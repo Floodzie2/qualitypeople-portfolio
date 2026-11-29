@@ -4,6 +4,7 @@ import { ArchitectureDetail } from './ArchitectureDetail'
 import { ArchitectureDiagrams } from './ArchitectureDiagrams'
 import { ManualTestingChecklist } from './ManualTestingChecklist'
 import { QualityEngineeringStrategy } from './QualityEngineeringStrategy'
+import { QEAgentTeam } from './QEAgentTeam'
 
 const capabilities = [
   {
@@ -85,6 +86,7 @@ function App() {
           <a href="#manual-sit">Manual SIT</a>
           <a href="#delivery">Deployment</a>
           <a href="#ai-evaluation">AI evaluation</a>
+          <a href="#qe-agent-team">QE agent team</a>
           <a href="#defect-evidence">Defect evidence</a>
           <a href="#approach">AI &amp; approach</a>
         </nav>
@@ -121,6 +123,7 @@ function App() {
           <option value="manual-sit">Manual SIT</option>
           <option value="delivery">Deployment</option>
           <option value="ai-evaluation">AI evaluation</option>
+          <option value="qe-agent-team">QE agent team</option>
           <option value="defect-evidence">Defect evidence</option>
           <option value="approach">AI and approach</option>
         </select>
@@ -1112,6 +1115,8 @@ function App() {
             </a>.
           </p>
         </section>
+
+        <QEAgentTeam />
 
         <section className="content-section defect-evidence-section" id="defect-evidence">
           <div className="section-heading">
