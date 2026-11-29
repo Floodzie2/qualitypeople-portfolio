@@ -174,6 +174,16 @@ npm run build
 
 The portfolio and application are maintained in separate repositories and deployed independently to Cloudflare Pages. Changes should be made on a branch, reviewed in a pull request, and published only after the relevant checks and preview have been reviewed.
 
+## QE Agent Team — human-in-the-loop multi-agent prototype
+
+A separate proof of concept is being developed in `qe-agent-team`. Its proposed architecture has a central QE Orchestrator coordinating four specialist agents: Requirements Analyst, Test Designer, Test Execution and AI Evaluation. Human QA professionals provide direction, clarify requirements, approve consequential actions and own final quality decisions. All agent-to-agent hand-offs are routed through the Orchestrator.
+
+The first local VS Code custom agent, Requirements Analyst, has completed an initial run using Qwen 3.5 4B served locally by Magnitude. Against a hypothetical QualityPeople contact-form requirement, it produced a ten-part analysis, identified missing acceptance criteria and raised questions for human clarification. The first run also exposed areas to improve: separating explicit requirements from assumptions and recommendations, and avoiding unsupported technology or jurisdiction examples.
+
+**Status and limitations:** this is an early prototype, not a completed multi-agent system. The Orchestrator and the other three specialist agents have not yet been implemented; shared state, formal evaluation and end-to-end workflow remain planned. The first analysis is a qualitative baseline, not a validated benchmark.
+
+The project also connects to earlier study of expert systems, CLIPS, neural networks, natural language processing, machine learning and fuzzy logic during computing studies in the late 1990s. CLIPS was used for a practical exercise at Griffith College; the original assignment has not yet been recovered.
+
 ## Guiding principle
 
 **Evidence over claims.** A passing build shows that the site builds; automated tests provide evidence about specific behaviours; neither should be presented as proof of qualities they do not measure.
