@@ -182,7 +182,7 @@ The first local VS Code custom agent, Requirements Analyst, has completed an ini
 
 **Status and limitations:** this is an early prototype, not a completed multi-agent system. The Orchestrator and the other three specialist agents have not yet been implemented; shared state, formal evaluation and end-to-end workflow remain planned. The first analysis is a qualitative baseline, not a validated benchmark.
 
-The project also connects to earlier computing studies, which covered expert systems, CLIPS, neural networks, natural language processing, machine learning and fuzzy logic. CLIPS was used for a practical exercise at Griffith College; the original assignment has not yet been recovered.
+The project also connects to earlier computing studies, which covered expert systems, neural networks, natural language processing, machine learning and fuzzy logic.
 
 ## Guiding principle
 
