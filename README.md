@@ -182,7 +182,7 @@ The first local VS Code custom agent, Requirements Analyst, has completed an ini
 
 **Status and limitations:** this is an early prototype, not a completed multi-agent system. The Orchestrator and the other three specialist agents have not yet been implemented; shared state, formal evaluation and end-to-end workflow remain planned. The first analysis is a qualitative baseline, not a validated benchmark.
 
-The project also connects to earlier study of expert systems, CLIPS, neural networks, natural language processing, machine learning and fuzzy logic during computing studies in the late 1990s. CLIPS was used for a practical exercise at Griffith College; the original assignment has not yet been recovered.
+The project also connects to earlier computing studies: a Certificate in Computer Studies at Letterkenny in 1997, second-year BSc study at Griffith College, and final-year study at the University of Paisley, with graduation around 2000. Subjects remembered include expert systems, CLIPS, neural networks, natural language processing, machine learning and fuzzy logic. CLIPS was used for a practical exercise at Griffith College; the original assignment has not yet been recovered.
 
 ## Guiding principle
 
