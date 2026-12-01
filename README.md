@@ -182,7 +182,7 @@ The first local VS Code custom agent, Requirements Analyst, has completed an ini
 
 **Status and limitations:** this is an early prototype, not a completed multi-agent system. The Orchestrator and the other three specialist agents have not yet been implemented; shared state, formal evaluation and end-to-end workflow remain planned. The first analysis is a qualitative baseline, not a validated benchmark.
 
-The project also connects to earlier computing studies, which covered expert systems, neural networks, natural language processing, machine learning and fuzzy logic.
+My interest in artificial intelligence has roots in my computing studies, where I explored expert systems, neural networks, natural language processing (NLP), machine learning and fuzzy logic. This included practical exposure to CLIPS, an early expert-system development environment based on symbolic AI and rule-based reasoning. Expert systems were among the earlier practical applications of AI, using structured knowledge and logical rules to replicate aspects of human decision-making. Although AI has evolved considerably, many of these foundational principles remain relevant today, particularly in rule engines, knowledge representation, decision logic, explainable systems and modern NLP applications.
 
 ## Guiding principle
 
